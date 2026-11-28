@@ -26,7 +26,8 @@ public class InvalidOptionException extends Exception {
      * 
      * @param message description of why the option was invalid.
      */
-    public InvalidOptionException(String message) {
+    public InvalidOptionException(String message)
+    {
         super(message);
     }
 
