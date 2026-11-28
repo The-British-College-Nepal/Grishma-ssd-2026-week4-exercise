@@ -8,7 +8,7 @@ package exceptions;
  * 2. Providing standard constructors that pass messages and causes to super.
  * 3. Adding proper Javadoc documentation with @author tags.
  * 
- * @author mdixon
+ * @author Grishma Adhikari
  */
 public class InvalidOptionException extends Exception {
 
